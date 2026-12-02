@@ -12,7 +12,8 @@
       "commitBodyTable": true,
       "registryUrls": [
         "https://deb.debian.org/debian?suite=Debian13.7&components=main,contrib,non-free&binaryArch=amd64"
-      ]
+      ],
+      "automerge": true
     },
     {
       "matchManagers": ["dockerfile"],
@@ -29,7 +30,8 @@
       "matchUpdateTypes": ["minor", "patch", "digest"],
       "matchDatasources": ["docker"],
       "groupName": "packages",
-      "pinDigests": true
+      "pinDigests": true,
+      "automerge": true
     }
   ],
   "customManagers": [
