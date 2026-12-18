@@ -212,6 +212,7 @@ if [[ "${MAPSHOT_MODE}" == "render" ]]; then
             -v "${MAPSHOT_LOG_LEVEL}" \
             "${FACTORIO_SAVE}"
         echo -n "${checksum}" > "${CHECKSUM_FILE}"
+	# FIXME: rdfind -makehardlinks true d-*
     fi
     echo "... done"
 
